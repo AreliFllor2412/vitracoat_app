@@ -22,15 +22,15 @@ class VitraTheme {
         filled: true,
         fillColor: Colors.white,
         contentPadding: const EdgeInsets.symmetric(horizontal: 14, vertical: 14),
-        prefixIconColor: navy.withOpacity(.75),
-        suffixIconColor: navy.withOpacity(.75),
+        prefixIconColor: navy.withValues(alpha: .75),
+        suffixIconColor: navy.withValues(alpha: .75),
         border: OutlineInputBorder(
           borderRadius: BorderRadius.circular(16),
-          borderSide: BorderSide(color: Colors.black.withOpacity(.08)),
+          borderSide: BorderSide(color: Colors.black.withValues(alpha: .08)),
         ),
         enabledBorder: OutlineInputBorder(
           borderRadius: BorderRadius.circular(16),
-          borderSide: BorderSide(color: Colors.black.withOpacity(.08)),
+          borderSide: BorderSide(color: Colors.black.withValues(alpha: .08)),
         ),
         focusedBorder: OutlineInputBorder(
           borderRadius: BorderRadius.circular(16),

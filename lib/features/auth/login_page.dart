@@ -1,4 +1,4 @@
- import 'dart:ui';
+import 'dart:ui';
 import 'package:flutter/material.dart';
 import '../../app/routes.dart';
 import '../../app/theme.dart';
@@ -67,7 +67,7 @@ class _LoginPageState extends State<LoginPage> {
               height: 360,
               width: 360,
               decoration: BoxDecoration(
-                color: VitraTheme.blue.withOpacity(.10),
+                color: VitraTheme.blue.withValues(alpha: .10),
                 shape: BoxShape.circle,
               ),
             ),
@@ -79,7 +79,7 @@ class _LoginPageState extends State<LoginPage> {
               height: 380,
               width: 380,
               decoration: BoxDecoration(
-                color: VitraTheme.yellow.withOpacity(.18),
+                color: VitraTheme.yellow.withValues(alpha: .18),
                 shape: BoxShape.circle,
               ),
             ),
@@ -103,10 +103,10 @@ class _LoginPageState extends State<LoginPage> {
                           decoration: BoxDecoration(
                             color: Colors.white,
                             borderRadius: BorderRadius.circular(28),
-                            border: Border.all(color: Colors.black.withOpacity(.06)),
+                            border: Border.all(color: Colors.black.withValues(alpha: .06)),
                             boxShadow: [
                               BoxShadow(
-                                color: Colors.black.withOpacity(.06),
+                                color: Colors.black.withValues(alpha: .06),
                                 blurRadius: 20,
                                 offset: const Offset(0, 12),
                               ),
@@ -130,7 +130,7 @@ class _LoginPageState extends State<LoginPage> {
                         child: Text(
                           'Acceso al sistema',
                           style: TextStyle(
-                            color: Colors.black.withOpacity(.55),
+                            color: Colors.black.withValues(alpha: .55),
                             fontWeight: FontWeight.w700,
                             fontSize: 13,
                           ),
@@ -146,12 +146,12 @@ class _LoginPageState extends State<LoginPage> {
                           child: Container(
                             padding: const EdgeInsets.all(16),
                             decoration: BoxDecoration(
-                              color: Colors.white.withOpacity(.72),
+                              color: Colors.white.withValues(alpha: .72),
                               borderRadius: BorderRadius.circular(26),
-                              border: Border.all(color: Colors.white.withOpacity(.55)),
+                              border: Border.all(color: Colors.white.withValues(alpha: .55)),
                               boxShadow: [
                                 BoxShadow(
-                                  color: Colors.black.withOpacity(.08),
+                                  color: Colors.black.withValues(alpha: .08),
                                   blurRadius: 26,
                                   offset: const Offset(0, 14),
                                 ),
@@ -250,7 +250,10 @@ class _LoginPageState extends State<LoginPage> {
                                     mainAxisAlignment: MainAxisAlignment.spaceBetween,
                                     children: [
                                       TextButton(onPressed: _loading ? null : () {}, child: const Text('Soporte')),
-                                      TextButton(onPressed: _loading ? null : () {}, child: const Text('Olvidé mi contraseña')),
+                                      TextButton(
+                                        onPressed: _loading ? null : () {},
+                                        child: const Text('Olvidé mi contraseña'),
+                                      ),
                                     ],
                                   ),
                                 ],
@@ -264,7 +267,11 @@ class _LoginPageState extends State<LoginPage> {
                       Text(
                         '© ${DateTime.now().year} Vitracoat',
                         textAlign: TextAlign.center,
-                        style: TextStyle(color: Colors.black.withOpacity(.45), fontSize: 12, fontWeight: FontWeight.w700),
+                        style: TextStyle(
+                          color: Colors.black.withValues(alpha: .45),
+                          fontSize: 12,
+                          fontWeight: FontWeight.w700,
+                        ),
                       ),
                     ],
                   ),
